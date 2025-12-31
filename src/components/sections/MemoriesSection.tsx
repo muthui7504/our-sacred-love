@@ -2,13 +2,13 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef, useState } from "react";
 import { Heart, Calendar, MapPin } from "lucide-react";
-import portrait1 from "@/assets/portrait-1.jpg";
-import portrait2 from "@/assets/portrait-2.jpg";
-import portrait3 from "@/assets/portrait-3.jpg";
-import memory1 from "@/assets/memory-1.jpg";
-import memory2 from "@/assets/memory-2.jpg";
-import memory3 from "@/assets/memory-3.jpg";
-import coupleSunset from "@/assets/couple-sunset.jpg";
+import portrait1 from "@/assets/smile.jpeg";
+import portrait2 from "@/assets/peaace.jpeg";
+import portrait3 from "@/assets/brighter2.jpeg";
+import memory1 from "@/assets/first.jpg";
+import memory2 from "@/assets/growing.jpeg";
+import memory3 from "@/assets/brigter.jpeg";
+import coupleSunset from "@/assets/time.jpeg";
 
 interface Memory {
   image: string;
@@ -38,20 +38,20 @@ const memories: Memory[] = [
   },
   {
     image: memory2,
-    caption: "Walking together, always.",
-    date: "Autumn 2024",
+    caption: "Growing together, always.",
+    date: "Graduation rehearsal 2025",
     location: "Our favorite path",
   },
   {
     image: coupleSunset,
     caption: "Captured love, kept in time.",
-    date: "Golden Hour",
-    location: "By the sea",
+    date: "November 20 2025",
+    location: "tired with rehearsal, ",
   },
   {
     image: portrait3,
     caption: "The one who makes every day brighter.",
-    date: "Spring",
+    date: "Forever",
     location: "In the garden",
   },
   {

@@ -6,10 +6,10 @@ const HeroSection = () => {
   return (
     <section className="relative min-h-screen flex items-center justify-center overflow-hidden">
       {/* Background Image */}
-      <div 
-        className="absolute inset-0 bg-cover bg-center bg-no-repeat"
-        style={{ backgroundImage: `url(${heroBg})` }}
-      >
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{ backgroundImage: `url(${heroBg})` }}
+        >
         <div className="absolute inset-0 bg-gradient-to-b from-ivory/30 via-transparent to-cream/60" />
       </div>
 
@@ -59,7 +59,7 @@ const HeroSection = () => {
             transition={{ delay: 0.3, duration: 0.8 }}
             className="text-muted-foreground uppercase tracking-[0.3em] text-sm mb-4 font-body"
           >
-            A Love Letter To You
+            A Love Letter To My Queen
           </motion.p>
         </motion.div>
 
@@ -81,7 +81,7 @@ const HeroSection = () => {
           className="space-y-4"
         >
           <h2 className="text-3xl md:text-4xl font-script text-gold">
-            For My Beloved
+            For My Beloved Wifey, My Eternal Treasure <br /><b> Olivia</b>
           </h2>
           <p className="text-lg md:text-xl text-muted-foreground font-body max-w-2xl mx-auto">
             With God as our foundation, every moment with you is a blessing I cherish deeply.
@@ -100,7 +100,7 @@ const HeroSection = () => {
             transition={{ duration: 2, repeat: Infinity, ease: "easeInOut" }}
             className="flex flex-col items-center gap-2 text-muted-foreground"
           >
-            <span className="text-sm font-body tracking-widest uppercase">Scroll to explore</span>
+            <span className="text-sm font-body tracking-widest uppercase"></span>
             <div className="w-px h-8 bg-gradient-to-b from-primary to-transparent" />
           </motion.div>
         </motion.div>

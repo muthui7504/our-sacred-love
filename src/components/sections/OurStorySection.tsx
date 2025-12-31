@@ -1,8 +1,9 @@
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
-import coupleSunset from "@/assets/couple-sunset.jpg";
-import memory1 from "@/assets/memory-1.jpg";
+import coupleSunset from "@/assets/first.jpg";
+import memory1 from "@/assets/second.jpg";
+
 
 const OurStorySection = () => {
   const ref = useRef(null);
@@ -11,17 +12,17 @@ const OurStorySection = () => {
   const storyParts = [
     {
       title: "The Beginning",
-      content: "From the moment our paths crossed, I knew God had something special in store. What started as a chance encounter became the greatest blessing of my life. Your smile lit up my world in ways I never knew possible.",
+      content: "When I first saw you, it was during an evening revival service in October. I was at the media desk, nikiproject scriptures and worship songs. In the middle of worship, I turned my head and saw you praying. In that quiet moment, your beauty and the peace you carried touched my heart, and I felt something I couldn’t explain.",
       image: coupleSunset,
     },
     {
-      title: "Growing Together",
-      content: "Through every challenge and every joy, we've grown stronger together. Your faith inspires me daily, and your love makes me want to be a better person. In you, I found not just a partner, but a soulmate who walks with me in faith.",
+      title: "Finding You Again",
+      content: "After that day, I searched for you, but you were gone. Months passed. Then one Sunday, while I was dancing at the back of the church, I saw you again. Something led me forward to my projection seat. I turned my head, and there you were—the girl my heart never forgot.",
       image: memory1,
     },
     {
       title: "God's Perfect Timing",
-      content: "Looking back, I see God's hand in every step of our journey. The lessons learned, the laughter shared, the tears wiped away — all of it has brought us closer to each other and closer to Him. This love story is His masterpiece.",
+      content: "Even then, you slipped away once more. But God wasn’t done. Two weeks later, I got your number, and we began talking. Now here we are, sharing moments, love, and laughter. Looking back, I see it clearly—God was guiding our story, perfectly, gently, and right on time.",
       image: null,
     },
   ];
